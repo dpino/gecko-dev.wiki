@@ -9,14 +9,14 @@ An agent cluster is a combination of agents. For instance:
 
 Depending on the type of agent cluster, the HTML standard defines whether is possible to share memory between the agents that conform the cluster or not.
 
-The following pairs of global objects are each within the same agent cluster, and thus can use SharedArrayBuffer instances to share memory with each other:
+The following pairs of global objects are each **within the same agent cluster**, and thus can use SharedArrayBuffer instances to share memory with each other:
 
 * A Window object and a dedicated worker that it created.
 * A worker (of any type) and a dedicated worker it created.
 * A Window object A and the Window object of an iframe element that A created that could be same origin-domain with A.
 * A Window object and a same origin-domain Window object that opened it.
 
-The following pairs of global objects are not within the same agent cluster, and thus cannot share memory:
+The following pairs of global objects are **not within the same agent cluster**, and thus cannot share memory:
 
 * A Window object and a shared worker it created.
 * A worker (of any type) and a shared worker it created.
