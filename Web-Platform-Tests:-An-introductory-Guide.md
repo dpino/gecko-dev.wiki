@@ -2,7 +2,7 @@ Source: https://developer.mozilla.org/en-US/docs/Mozilla/QA/web-platform-tests
 
 How to run WPT:
 ```bash
-$ ./mach test
+    $ ./mach test
 ```
 
 How to run a single WPT:
@@ -15,6 +15,6 @@ How to run a single WPT:
 How to create a new test:
 
 ```bash
-$ ./mach wpt-create testing/web-platform/tests/spec/new_test.html
-$ ./mach wpt-manifest-update
+    $ ./mach wpt-create testing/web-platform/tests/spec/new_test.html
+    $ ./mach wpt-manifest-update
 ```
