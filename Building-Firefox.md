@@ -1,4 +1,4 @@
-Source:
+Source: https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Simple_Firefox_build
 
 This project's repository is a fork of gecko-dev, a mirror of Firefox source code. All you need to build Firefox is to clone this repository and following the instructions below.
 
