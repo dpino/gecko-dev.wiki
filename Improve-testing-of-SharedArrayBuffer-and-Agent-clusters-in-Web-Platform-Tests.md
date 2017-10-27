@@ -2,9 +2,10 @@ This project has as a goal to improve WPT tests related with shared memory and a
 
 The latest JavaScript standard features a **shared memory** mechanism (_SharedArrayBuffer_) that allows different processes to shared memory. In a JavaScript engine, the equivalent of a process or thread is an agent. An agent defines a independent execution context with its own environment and execution stack. Normally, in a browser a JavaScript engine will correspond to worker (_DedicatedWorker_, __SharedWorker__ and _ServiceWorker_) or to a a different window or iframe inside the same-origin of the parent window.
 
-An agent cluster is a combination of agents. For instance, a **window** that starts a **DedicatedWorker** creates an agent cluster.
+An agent cluster is a combination of agents. For instance:
 
-A **SharedWorker** can also start one or many workers (_DedicatedWorker_, _SharedWorker_, _ServiceWorker_), which conforms a different agent cluster.
+* A **window** that starts a **DedicatedWorker** creates an agent cluster.
+* A **SharedWorker** can also start one or many workers (_DedicatedWorker_, _SharedWorker_, _ServiceWorker_).
 
 Depending on the type of agent cluster, the HTML standard defines whether is possible to share memory between the agents that conform the cluster or not.
 
