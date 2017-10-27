@@ -16,4 +16,4 @@ Once the built process is completed, run the build:
 $ ./mach run
 ```
 
-To check how to run the web-platform-tests see: 
+To check how to run the web-platform-tests see: https://github.com/dpino/gecko-dev/wiki/Web-Platform-Tests:-An-introductory-Guide
